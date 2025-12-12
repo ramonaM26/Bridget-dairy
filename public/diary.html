@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Bridget Jones Diary 📒</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>BRIDGET JONES DIARY</h1>
+
+    <!-- create entry -->
+     <section>
+        <h2>Create Entry</h2>
+        <form action="/entry/create" method="POST">
+            <label>Title</label>
+            <input type="text" name="title" placeholder="Entry Title" required>
+
+            <label>Content</label>
+            <textarea name="content" placeholder="Write your diary..." required></textarea>
+
+            <button type="submit">Create Entry</button>
+        </form>
+     </section>
+
+     <hr>
+
+     <!-- Edit Entry -->
+
+     <section>
+        <h2>Edit Entry</h2>
+        <form action="/entry/update" method="POST">
+            <label>Entry ID</label>
+            <input type="number" name="title" placeholder="Updated Title" required>
+
+            <label>Content</label>
+            <textarea name="content" placeholder="Updated Content" required></textarea>
+
+            <button type="submit">Create Entry</button>
+        </form>
+     </section>
+
+     <hr>
+
+     <!-- Delete Entry -->
+
+     <section>
+        <h2>Delete Entry</h2>
+        <form action="/entry/delete" method="POST">
+            <label>Entry ID</label>
+            <input type="number" name="id" placeholder="ID of entry to delete" required>
+            
+            <button type="submit">Create Entry</button>
+        </form>
+     </section>
+
+     <hr>
+
+     <!-- View Entry -->
+
+     <section>
+        <h2>View Entry</h2>
+        <form action="/details" method="GET">
+            <label>Entry ID</label>
+            <input type="number" name="id" placeholder="ID of entry to view" required>
+            <button type="submit">View Entry</button>
+        </form>
+     </section>
+    
+</body>
+</html>

@@ -1,0 +1,33 @@
+body{
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    line-height: 1.5;
+}
+
+h1{
+    text-align: center;
+}
+
+section{
+    margin-bottom: 40px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    padding: 10px 20px;
+    background: black;
+    color:  white;
+    border: none;
+    cursor: pointer;
+}
+
+button.delete {
+    background: red;
+}

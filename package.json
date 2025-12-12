@@ -1,0 +1,21 @@
+{
+  "name": "bridget-dairy",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ramonaM26/Bridget-dairy.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ramonaM26/Bridget-dairy/issues"
+  },
+  "homepage": "https://github.com/ramonaM26/Bridget-dairy#readme"
+}
