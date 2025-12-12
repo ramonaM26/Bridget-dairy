@@ -11,6 +11,6 @@ app.use("/", require("./routes"));
 
 // start server
 app.listen(3000, () =>{
-    console.log("Server running at ");
+    console.log("Server running at http://localhost:3000/diary.html");
 } );
 
