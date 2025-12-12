@@ -19,24 +19,40 @@
             <label>Content</label>
             <textarea name="content" placeholder="Write your diary..." required></textarea>
 
+            <label>Category</label>
+            <input type="text" name="category" placeholder="E.g. Mood, Work, Personal" required>
+            
+            <label>Date</label>
+            <input type="date" name="date" required>
+
+            <label>Time</label>
+            <input type="time" name="time" required>
+
+
             <button type="submit">Create Entry</button>
         </form>
      </section>
 
      <hr>
 
-     <!-- Edit Entry -->
+     <!-- update Entry -->
 
      <section>
         <h2>Edit Entry</h2>
         <form action="/entry/update" method="POST">
             <label>Entry ID</label>
-            <input type="number" name="title" placeholder="Updated Title" required>
+            <input type="number" name="id"  required>
 
-            <label>Content</label>
-            <textarea name="content" placeholder="Updated Content" required></textarea>
+            <label>New Title</label>
+            <input type="text" name="title" required>
 
-            <button type="submit">Create Entry</button>
+            <label>New Content</label>
+            <textarea name="content" required></textarea>
+
+            <label>New Category</label>
+            <input type="text" name="category" required>
+
+            <button type="submit">update Entry</button>
         </form>
      </section>
 
@@ -50,13 +66,13 @@
             <label>Entry ID</label>
             <input type="number" name="id" placeholder="ID of entry to delete" required>
             
-            <button type="submit">Create Entry</button>
+            <button class="delete" type="submit">Delete Entry</button>
         </form>
      </section>
 
      <hr>
 
-     <!-- View Entry -->
+     <!-- View One Entry -->
 
      <section>
         <h2>View Entry</h2>
@@ -66,6 +82,39 @@
             <button type="submit">View Entry</button>
         </form>
      </section>
+     <hr>
+
+     <!-- view all entries -->
+
+     <section>
+        <h2>View All Entries</h2>
+        <a href="/entries" target="_blank"><button type="button">Show all entries</button></a>
+     </section>
+     <hr>
+
+     <!-- search -->
+
+     <section>
+        <h2>Search</h2>
+        <form action="/search" method="GET">
+
+            <label>Search by exact date</label>
+            <input type="date" name="date">
+
+            <label>Search by Month (01-12)</label>
+            <input type="text" name="Month">
+
+            <label>Search by Year (YYYY)</label>
+            <input type="text" name="Year">
+
+            <label>Search by Category</label>
+            <input type="text" name="category">
+
+            <button type="submit">Search</button>
+        </form>
+     </section>
+
+
     
 </body>
 </html>

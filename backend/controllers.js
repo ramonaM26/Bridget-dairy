@@ -33,6 +33,13 @@ module.exports = {
 
     search(req, res) {
         const {date, month, year, category} = req.query;
+        
+        if (!date && !month && !year && !category){
+
+            return res.json({message:'Please enter atleast one search'});
+        }
+
+
         let query = "SELECT * FROM diary WHERE 1=1";
         let params = [];
 
